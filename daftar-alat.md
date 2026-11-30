@@ -1,0 +1,1 @@
+Mikroskop, Thermometer, Cawan Petri
